@@ -9,4 +9,6 @@ The mock-ups cover four aspects of Mirador 3:
 3. Information panels ([video](https://stanford.box.com/s/t5rc8euv7g0s3tkdsl2z5865qz5y6i8w) | [interactive mockup](https://xd.adobe.com/view/5f66ba72-88c1-46b2-7471-c0922048dc52-2957/))
 4. Catalog ([video](https://stanford.box.com/s/vr8p2jc5lai137c8c7w6kjs0vkyqkvu7) | [interactive mockup for desktop](https://xd.adobe.com/view/14dc1514-af55-4ae3-4c4a-e4c8fcc2d62b-62ed/) | [interactive mockup for mobile](https://xd.adobe.com/view/821be60d-f5a7-4eab-66c7-2efe3106bd63-f42a/))
   
+### We want your feedback 
+
 

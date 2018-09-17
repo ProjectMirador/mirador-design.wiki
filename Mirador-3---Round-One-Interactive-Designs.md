@@ -4,7 +4,7 @@ For each interactive mock-up there is an accompanying video walkthrough to give 
 
 The mock-ups cover four aspects of Mirador 3:
 
-1. Application and window structure (video | interactive mockup)
+1. Application and window structure ([video](https://stanford.box.com/s/rwi2m6zzhgz4rykbyozngblbezjg1m0k) | [interactive mockup](https://xd.adobe.com/view/4acc6b79-5299-4189-7667-650f1e956234-3cfd/))
 2. Window management (video | interactive mockup)
 3. Information panels (video | interactive mockup)
 4. Catalog (video | interactive mockup for desktop | interactive mockup for mobile)

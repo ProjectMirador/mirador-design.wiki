@@ -10,5 +10,7 @@ The mock-ups cover four aspects of Mirador 3:
 4. Catalog ([video](https://stanford.box.com/s/vr8p2jc5lai137c8c7w6kjs0vkyqkvu7) | [interactive mockup for desktop](https://xd.adobe.com/view/14dc1514-af55-4ae3-4c4a-e4c8fcc2d62b-62ed/) | [interactive mockup for mobile](https://xd.adobe.com/view/821be60d-f5a7-4eab-66c7-2efe3106bd63-f42a/))
   
 ### We want your feedback 
+Please give us feedback on these designs by [opening an issue in this repository](https://github.com/ProjectMirador/mirador-design/issues). Please use tags to indicate which mockup you are providing feedback on.   
+
 
 

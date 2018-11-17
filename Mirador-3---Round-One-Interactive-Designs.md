@@ -11,7 +11,7 @@ The mock-ups cover four aspects of Mirador 3:
 
 Update on 2018-11-16
 
-5. Annotations (read-only, not creating/editing) [interactive mockup for desktop](https://xd.adobe.com/view/f2440f29-045b-4d8d-7b61-0d5c8ece8104-8475/) 
+5. Viewing annotations [interactive mockup for desktop](https://xd.adobe.com/view/f2440f29-045b-4d8d-7b61-0d5c8ece8104-8475/) 
 
   
 ### We want your feedback 

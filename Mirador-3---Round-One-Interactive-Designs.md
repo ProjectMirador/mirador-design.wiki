@@ -13,6 +13,9 @@ Update on 2018-11-16
 
 5. Viewing annotations [interactive mockup for desktop](https://xd.adobe.com/view/f2440f29-045b-4d8d-7b61-0d5c8ece8104-8475/) 
 
+Update on 2019-01-25
+
+6. Window and workspace behavior [interactive mockups](https://xd.adobe.com/view/a470e834-eaef-4168-60db-aa90f130c384-d241/) (when viewing a mockup screen, click the Mirador icon to return to the main index page for this set of mockups)
   
 ### We want your feedback 
 Please give us feedback on these designs by [opening an issue in this repository](https://github.com/ProjectMirador/mirador-design/issues). Please use tags to indicate which mockup you are providing feedback on.   

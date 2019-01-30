@@ -36,10 +36,10 @@ Viewing, navigating, and manipulating layers
 
 The videos below show the original design concepts for Mirador 3. Most of the accompanying mockups have been revised or expanded since these videos were made, but they remain illustrative of the high level approach and proposed design patterns for Mirador 3. 
 
-1. Application and window structure ([video](https://stanford.box.com/s/rwi2m6zzhgz4rykbyozngblbezjg1m0k))
-2. Workspace window management ([video](https://stanford.box.com/s/ufx70lhthuvgn0faa870i9varqralfkx))
-3. Information panels ([video](https://stanford.box.com/s/t5rc8euv7g0s3tkdsl2z5865qz5y6i8w))
-4. Catalog ([video](https://stanford.box.com/s/vr8p2jc5lai137c8c7w6kjs0vkyqkvu7))
+1. Application and window structure ([video](https://stanford.box.com/s/rwi2m6zzhgz4rykbyozngblbezjg1m0k)) (Sep 14, 2018)
+2. Workspace window management ([video](https://stanford.box.com/s/ufx70lhthuvgn0faa870i9varqralfkx)) (Sep 14, 2018)
+3. Information panels ([video](https://stanford.box.com/s/t5rc8euv7g0s3tkdsl2z5865qz5y6i8w)) (Sep 14, 2018)
+4. Catalog ([video](https://stanford.box.com/s/vr8p2jc5lai137c8c7w6kjs0vkyqkvu7)) (Sep 14, 2018)
 
 
 ## We want your feedback 

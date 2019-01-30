@@ -28,7 +28,7 @@ Selecting manifests from a pre-defined set
 9. [Annotations](https://xd.adobe.com/view/f2440f29-045b-4d8d-7b61-0d5c8ece8104-8475/) (Nov 16, 2018)\
 Viewing & filtering annotations
 
-10. Layers\
+10. [Layers](https://xd.adobe.com/view/3cf8c3d0-de1b-45ce-5c21-f9b2b503e1bf-4ac9/) (Jan 14, 2019)\
 Viewing, navigating, and manipulating layers
 
 

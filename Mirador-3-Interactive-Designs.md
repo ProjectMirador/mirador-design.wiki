@@ -31,6 +31,9 @@ Viewing & filtering annotations
 10. [Layers](https://xd.adobe.com/view/3cf8c3d0-de1b-45ce-5c21-f9b2b503e1bf-4ac9/) (Jan 14, 2019)\
 Viewing, navigating, and manipulating layers
 
+11. [Switch workspace types](https://xd.adobe.com/view/cb7e95d5-6264-4356-52cc-9bfab37ce8e5-bd4f/) (Feb 6, 2019)\
+Switch between free-form, grid, and mosaic workspace layouts
+
 
 ## Videos
 

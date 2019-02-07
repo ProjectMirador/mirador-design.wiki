@@ -34,6 +34,8 @@ Viewing, navigating, and manipulating layers
 11. [Switch workspace types](https://xd.adobe.com/view/cb7e95d5-6264-4356-52cc-9bfab37ce8e5-bd4f/) (Feb 6, 2019)\
 Switch between free-form, grid, and mosaic workspace layouts
 
+12. [Load window plugin](https://xd.adobe.com/view/477b3833-0ae4-47fa-6032-15d9b7bcd9f0-314a/) (Feb. 7, 2019)\
+Proposed plugin for load window, with list and card views, and means for adding resource via IIIF URL
 
 ## Videos
 

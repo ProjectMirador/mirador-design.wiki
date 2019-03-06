@@ -13,7 +13,7 @@ Managing and navigating multiple windows in an extensible workspace using the wo
 Adding windows to a workspace, maximizing, resizing
 (when viewing a mockup screen, click the Mirador icon to return to the main index page for this set of mockups)
 
-5. [Sidebar panel content & navigation](https://xd.adobe.com/view/2b634206-c940-4835-5f00-30be1edfd7a3-5d52/) (Jan 11, 2019)\
+5. [Sidebar panel content & navigation](https://xd.adobe.com/view/2b634206-c940-4835-5f00-30be1edfd7a3-5d52/) (updated Mar 6, 2019)\
 Navigating collection / manifest / canvas lists and metadata
 
 6. [View menu & thumbnail strip behaviour](https://xd.adobe.com/view/722eb97d-f86b-485a-5a03-d4700ae0bc6c-041f/) (Jan 29, 2019)\

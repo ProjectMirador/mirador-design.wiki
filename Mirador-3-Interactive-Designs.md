@@ -29,12 +29,15 @@ Selecting manifests from a pre-defined set
 Viewing & filtering annotations
 
 10. [Layers](https://xd.adobe.com/view/3cf8c3d0-de1b-45ce-5c21-f9b2b503e1bf-4ac9/) (Jan 14, 2019)\
-Viewing, navigating, and manipulating layers
+Viewing, navigating, and manipulating layers. Includes some advanced layer features that might be part of one or more plugins. 
 
-11. [Switch workspace types](https://xd.adobe.com/view/cb7e95d5-6264-4356-52cc-9bfab37ce8e5-bd4f/) (Feb 6, 2019)\
+11. [Layers - core features only](https://xd.adobe.com/view/c0b13056-4bea-4164-78a6-c716d635089a-b680/) ( May 8, 2019)\
+Viewing and reordering layers, toggling layer visibility, adjusting layer opacity.
+
+12. [Switch workspace types](https://xd.adobe.com/view/cb7e95d5-6264-4356-52cc-9bfab37ce8e5-bd4f/) (Feb 6, 2019)\
 Switch between free-form, grid, and mosaic workspace layouts
 
-12. [Load window plugin](https://xd.adobe.com/view/477b3833-0ae4-47fa-6032-15d9b7bcd9f0-314a/) (Feb. 7, 2019)\
+13. [Load window plugin](https://xd.adobe.com/view/477b3833-0ae4-47fa-6032-15d9b7bcd9f0-314a/) (Feb. 7, 2019)\
 Proposed plugin for load window, with list and card views, and means for adding resource via IIIF URL
 
 ## Videos

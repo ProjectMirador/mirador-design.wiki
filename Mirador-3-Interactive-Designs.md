@@ -40,6 +40,9 @@ Switch between free-form, grid, and mosaic workspace layouts
 13. [Load window plugin](https://xd.adobe.com/view/477b3833-0ae4-47fa-6032-15d9b7bcd9f0-314a/) (Feb. 7, 2019)\
 Proposed plugin for load window, with list and card views, and means for adding resource via IIIF URL
 
+14. [Collections & multi-volume works](https://xd.adobe.com/view/c8fa72db-dab0-4b9e-4b5f-72a1a23cba59-becb/) (Mar 6, 2019)\
+[See ticket](https://github.com/ProjectMirador/mirador/issues/2598) for additional discussion.
+
 ## Videos
 
 The videos below show the original design concepts for Mirador 3. Most of the accompanying mockups have been revised or expanded since these videos were made, but they remain illustrative of the high level approach and proposed design patterns for Mirador 3. 
